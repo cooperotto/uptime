@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 420,
-    "timeDay": 332,
-    "timeWeek": 332,
-    "timeMonth": 332,
-    "timeYear": 407,
+    "time": 419,
+    "timeDay": 244,
+    "timeWeek": 318,
+    "timeMonth": 329,
+    "timeYear": 406,
     "dailyMinutesDown": {
       "2026-04-13": 106,
       "2026-06-06": 85,
@@ -33,9 +33,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 401,
-    "timeDay": 418,
-    "timeWeek": 365,
-    "timeMonth": 324,
+    "timeDay": 370,
+    "timeWeek": 364,
+    "timeMonth": 326,
     "timeYear": 380,
     "dailyMinutesDown": {
       "2026-06-06": 78
@@ -53,10 +53,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 401,
-    "timeDay": 335,
-    "timeWeek": 343,
-    "timeMonth": 319,
-    "timeYear": 396,
+    "timeDay": 244,
+    "timeWeek": 321,
+    "timeMonth": 317,
+    "timeYear": 395,
     "dailyMinutesDown": {
       "2026-06-06": 70
     }
@@ -73,13 +73,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 412,
-    "timeDay": 423,
-    "timeWeek": 450,
-    "timeMonth": 481,
+    "timeDay": 297,
+    "timeWeek": 426,
+    "timeMonth": 479,
     "timeYear": 435,
-    "dailyMinutesDown": {
-      "2025-12-05": 33
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Contello",
@@ -92,11 +90,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 2102,
-    "timeDay": 2248,
-    "timeWeek": 3708,
-    "timeMonth": 2406,
-    "timeYear": 2227,
+    "time": 2119,
+    "timeDay": 5591,
+    "timeWeek": 4717,
+    "timeMonth": 2633,
+    "timeYear": 2245,
     "dailyMinutesDown": {}
   },
   {
@@ -105,12 +103,12 @@
     "icon": "https://icons.duckduckgo.com/ip3/glitchtip.ottooptics.io.ico",
     "slug": "glitch-tip",
     "status": "down",
-    "uptime": "78.39%",
+    "uptime": "78.31%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "61.59%",
-    "time": 268,
+    "uptimeYear": "61.39%",
+    "time": 269,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
@@ -118,7 +116,8 @@
     "dailyMinutesDown": {
       "2026-05-15": 88,
       "2026-06-06": 63,
-      "2026-12-04": 783,
+      "2026-12-05": 370,
+      "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
